@@ -14,7 +14,7 @@ infraestructura está definida con Terraform y la aplicación se monitorea con S
 
 | Integrante | Componente | Infraestructura |
 |---|---|---|
-| Angel Ali Cortes Gonzales | Usuarios (base), Grupos y miembros, Frontend | Azure con Terraform, monitoreo con Sentry |
+| Angel Ali Cortes Gonzalez | Usuarios (base), Grupos y miembros, Frontend | Azure con Terraform, monitoreo con Sentry |
 | Mathias Napoles Camarena | Pagos, saldos y deudas simplificadas | CI/CD con GitHub Actions, Docker |
 | Reilly Alejandro Parra Barroso | Gastos y división de gastos | Docker Hub |
 
